@@ -31,3 +31,12 @@ def test_cita_incompleta_no_se_guarda(client, datos_cita):
     assert respuesta.status_code == 200
     assert Cita.objects.count() == 0
     assert b"Completa todos los datos" in respuesta.content
+
+@pytest.mark.parametrize("campo", ["mascota", "servicio"])
+@pytest.mark.django_db
+def test_cita_sin_dato_obligatorio_no_se_guarda(client, datos_cita, campo):
+    datos = {**datos_cita, campo: ""}
+    respuesta = client.post(reverse("mascotas:citas"), datos)
+
+    assert respuesta.status_code == 200
+    assert Cita.objects.count() == 0

@@ -43,3 +43,11 @@ def test_correo_duplicado_no_crea_otro_cliente(client, datos_cliente):
     assert respuesta.status_code == 200
     assert Cliente.objects.count() == 1
     assert b"Ya existe un registro" in respuesta.content
+    
+@pytest.mark.django_db
+def test_registro_sin_nombre_no_crea_cliente(client, datos_cliente):
+    datos = {**datos_cliente, "nombre": ""}
+    respuesta = client.post(reverse("clientes:registro"), datos)
+
+    assert respuesta.status_code == 200
+    assert Cliente.objects.count() == 0
