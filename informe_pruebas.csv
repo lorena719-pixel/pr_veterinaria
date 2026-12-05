@@ -1,0 +1,16 @@
+﻿Archivo de pruebas;Prueba;Resultado;Segundos
+pruebas/test_citas;test_cita_valida_crea_solicitud;PASÓ;0.372
+pruebas/test_citas;test_cita_con_fecha_pasada_es_rechazada;PASÓ;0.06
+pruebas/test_citas;test_cita_incompleta_no_se_guarda;PASÓ;0.008
+pruebas/test_citas;test_cita_sin_dato_obligatorio_no_se_guarda[mascota];PASÓ;0.008
+pruebas/test_citas;test_cita_sin_dato_obligatorio_no_se_guarda[servicio];PASÓ;0.008
+pruebas/test_clientes;test_registro_valido_crea_cliente;PASÓ;0.008
+pruebas/test_clientes;test_registro_incompleto_no_crea_cliente;PASÓ;0.012
+pruebas/test_clientes;test_registro_sin_consentimiento_no_crea_cliente;PASÓ;0.01
+pruebas/test_clientes;test_correo_duplicado_no_crea_otro_cliente;PASÓ;0.012
+pruebas/test_clientes;test_registro_sin_nombre_no_crea_cliente;PASÓ;0.006
+pruebas/test_paginas;test_pagina_publica_carga[inicio];PASÓ;0.008
+pruebas/test_paginas;test_pagina_publica_carga[clientes:veterinarios];PASÓ;0.007
+pruebas/test_paginas;test_pagina_publica_carga[clientes:registro];PASÓ;0.007
+pruebas/test_paginas;test_pagina_publica_carga[mascotas:adopcion];PASÓ;0.009
+pruebas/test_paginas;test_pagina_publica_carga[mascotas:citas];PASÓ;0.006
